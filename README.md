@@ -20,7 +20,7 @@ I hate paper.  Environmental issues aside, it's a tech person's nightmare:
 In the past few months I've been bitten more than a few times by the problem of not having the right document around.  Sometimes I recycled a document I needed (who keeps water bills for two years?) and other times I just lost it... because paper.  I wrote this to make my life easier.
 
 
-# Alouette
+# ododooextra
 
 REarby does not control your scanner, it only helps you deal with what your scanner produces
 
